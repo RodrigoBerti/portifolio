@@ -118,5 +118,51 @@ h1{
 .sobre-paragrafo{
     text-align: center;
     font-size: 1.5rem;
-    
+}
+
+.projetos{
+    padding: 6rem 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.projetos-caixa{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1900px;
+    margin: auto;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.projetos-titulos{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.projetos-caixa:hover{
+    box-shadow: 0 10px 20px rgba(79,70,229,02);
+    transform: translateY(-10ox) scale(1.03);
+}
+
+.card{
+    background: rgba(255,255,255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--vidro);
+    overflow: hidden;
+}
+
+.card-img{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.info-projetos{
+ color: rgba(226, 232, 240, 0.8);
+ line-height: 1.25rem;
+}
+.paragrafo-proeto{
+
 }
