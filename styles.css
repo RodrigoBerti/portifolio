@@ -163,5 +163,29 @@ h1{
  line-height: 1.25rem;
 }
 .paragrafo-proeto{
+ margin: 10px;
+}
+
+.info-projetos{
+    margin: 10px;
+}
+
+.contatos{
+    
+}
+.contato-titulo{
+    
+}
+
+.conato{
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255,255,255, 0.05);
+    backdrop-filter: blur(5px);
+    padding: 2rem;
+    border: 1px solid var(--vidro);
+}
+
+.grupo-form{
 
 }
